@@ -1,6 +1,6 @@
 # Janvi Khaire
 
-BSc IT student with an interest in Data Analytics, Business Intelligence, and Software Development.
+B.E COMPS student with an interest in Data Analytics, Business Intelligence, and Software Development.
 
 ## About Me
 
